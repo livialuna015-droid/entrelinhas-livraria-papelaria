@@ -1,0 +1,13 @@
+{
+  "name": "entrelinhas-livraria-papelaria-api",
+  "version": "1.0.0",
+  "description": "API de uma livraria e papelaria - Atividade Final de Desenvolvimento WEB - UEPB",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
