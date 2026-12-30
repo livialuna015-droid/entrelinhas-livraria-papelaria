@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "nome": "Orgulho e Preconceito",
+    "categoria": "Livro",
+    "preco": 39.9,
+    "quantidade": 8,
+    "autor": "Jane Austen",
+    "anoPublicacao": 1813
+  },
+  {
+    "id": 2,
+    "nome": "Caderno Floral",
+    "categoria": "Papelaria",
+    "preco": 24.9,
+    "quantidade": 15,
+    "autor": null,
+    "anoPublicacao": null
+  },
+  {
+    "id": 3,
+    "nome": "Caneta Gel Preta",
+    "categoria": "Papelaria",
+    "preco": 6.5,
+    "quantidade": 30,
+    "autor": null,
+    "anoPublicacao": null
+  },
+  {
+    "id": 4,
+    "nome": "O Hobbit",
+    "categoria": "Livro",
+    "preco": 44.9,
+    "quantidade": 6,
+    "autor": "J. R. R. Tolkien",
+    "anoPublicacao": 1937
+  }
+]

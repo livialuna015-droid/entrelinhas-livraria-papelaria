@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f7f4ef; color: #302b27; }
+header { background: #354b3d; color: #fff; padding: 28px 16px; text-align: center; }
+.topo { display: flex; align-items: baseline; justify-content: center; gap: 12px; flex-wrap: wrap; }
+.marca { margin: 0; font-family: Georgia, serif; font-size: 38px; font-weight: bold; }
+.topo span { font-size: 14px; letter-spacing: 1px; }
+.chamada { margin: 12px auto 0; max-width: 620px; line-height: 1.5; }
+main { max-width: 760px; margin: auto; padding: 22px 16px; }
+section { margin-bottom: 26px; }
+h2 { color: #354b3d; font-family: Georgia, serif; }
+.sobre, .card, .formulario { background: #fff; border: 1px solid #e6dfd5; border-radius: 10px; padding: 16px; }
+.card { margin-bottom: 12px; }
+.card h3 { margin: 0 0 8px; font-family: Georgia, serif; }
+.card p { color: #625b54; }
+form { display: grid; gap: 8px; }
+input, select { width: 100%; padding: 10px; border: 1px solid #cfc7bc; border-radius: 6px; margin-bottom: 8px; }
+button { background: #354b3d; color: white; border: 0; border-radius: 6px; padding: 10px 14px; margin: 4px 6px 4px 0; cursor: pointer; }
+button.secundario { background: #81776d; }
+footer { background: #292d29; color: white; text-align: center; padding: 18px; }

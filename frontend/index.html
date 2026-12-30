@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entrelinhas | Livraria e Papelaria</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="topo"><p class="marca">Entrelinhas</p><span>Livraria & Papelaria</span></div>
+    <p class="chamada">Um lugar para encontrar sua próxima leitura e tudo para escrever novas ideias.</p>
+  </header>
+  <main>
+    <section class="sobre"><h2>Sobre a loja</h2><p>A Entrelinhas reúne livros e itens de papelaria para acompanhar seus estudos, sua criatividade e seus momentos de leitura.</p></section>
+    <section><h2>Nossos produtos</h2><div id="lista-produtos"></div></section>
+    <section class="formulario">
+      <h2 id="titulo-form">Cadastrar produto</h2>
+      <form id="form-produto">
+        <label for="nome">Nome do produto:</label><input id="nome" required>
+        <label for="categoria">Categoria:</label><select id="categoria" required><option value="Livro">Livro</option><option value="Papelaria">Papelaria</option></select>
+        <label for="preco">Preço (R$):</label><input type="number" id="preco" min="0.01" step="0.01" required>
+        <label for="quantidade">Quantidade em estoque:</label><input type="number" id="quantidade" min="0" step="1" required>
+        <div id="campos-livro">
+          <label for="autor">Autor (obrigatório para livros):</label><input id="autor">
+          <label for="anoPublicacao">Ano de publicação (obrigatório para livros):</label><input type="number" id="anoPublicacao" min="1450" step="1">
+        </div>
+        <button type="submit">Salvar produto</button><button type="button" id="cancelar" class="secundario" hidden>Cancelar edição</button>
+      </form><p id="mensagem" role="status"></p>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 Entrelinhas - Livraria & Papelaria</p></footer>
+</body>
+</html>
